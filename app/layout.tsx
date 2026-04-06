@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Providers } from '@/context/Providers';
 import { Navbar } from '@/components/layout/Navbar';
-import { Toast } from 'react-hot-toast';
+import { Toaster } from 'react-hot-toast';
 
 export const metadata: Metadata = {
   title: 'Virtual Mall - Your Ultimate Shopping Experience',
@@ -29,7 +29,10 @@ export default function RootLayout({
           <main className="flex-1">
             {children}
           </main>
-          <Toast />
+
+          {/* ✅ Correct toast container */}
+          <Toaster position="top-right" />
+          
         </Providers>
       </body>
     </html>
