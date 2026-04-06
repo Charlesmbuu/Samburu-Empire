@@ -18,8 +18,12 @@
   --ring: 210 40% 96%;
 }
 
-* {
-  @apply border border-border;
+*,
+*::before,
+*::after {
+  border-width: 1px;
+  border-style: solid;
+  border-color: hsl(var(--border));
 }
 
 body {
